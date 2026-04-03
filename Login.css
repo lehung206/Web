@@ -1,0 +1,74 @@
+/* Reset */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Khung login */
+table {
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Tiêu đề */
+h3 {
+    padding: 15px;
+    background: #3bb2d9;
+    color: white;
+}
+
+/* Ô input */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+/* Focus input */
+input:focus {
+    border-color: #3bb2d9;
+    outline: none;
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+/* Nút */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #3bb2d9;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover nút */
+button:hover {
+    background-color: #65bbe6;
+}
+
+/* Padding cho td */
+td {
+    padding: 12px;
+}
+
+/* Căn nút phải */
+td[align="right"] {
+    text-align: right;
+}
